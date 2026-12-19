@@ -36,7 +36,7 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 
 ## Aşama 4: Kesit 1.1.0
 
-- [ ] Kurulum paketleri: Windows kurulum programı (Inno Setup), macOS `.dmg`, Linux AppImage
+- [ ] Kurulum paketleri: Windows kurulum programı (Inno Setup), macOS `.dmg`, Linux AppImage (CI'da üretiliyor, [kesit#12](https://github.com/nosub-apps/kesit/pull/12); elle kurulum denemesi bekliyor)
 - [ ] Uygulama içi güncelleme: Ayarlar'da "Yeni sürümleri denetle" (ilk açılışta sorulur, varsayılan kapalı); açıksa yalnızca `api.github.com`'a son sürüm sorulur, README Gizlilik'te yazar. Yeni sürümde bant ve Güncelle düğmesi: Android APK indirip kurulumu başlatır (INTERNET ve paket kurma izni), Windows kurulum programını indirip çalıştırır, macOS/Linux indirme sayfasını açar. İndirilen dosya SHA256SUMS ile doğrulanır.
 - [ ] Sürüm akışı notu CHANGELOG'dan iki dilde üretsin
 - [ ] APK'yı işlemci türüne göre böl (her biri ~20-25 MB)
