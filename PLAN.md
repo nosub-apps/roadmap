@@ -2,7 +2,7 @@
 
 Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyayı okuyarak devam edebilmelidir.
 
-**Şu an:** Aşama 2 bitti, proje sahibinin işi bekleniyor: app-template PR'ını birleştirmek ve repoyu template olarak işaretlemek. Sonra Aşama 3.
+**Şu an:** Aşama 3 başlıyor. Bekleyen: proje sahibi `nosub-apps/kesit` reposunu public açacak, dört Android secret'ını girecek ve app-template'i template olarak işaretleyecek. Kesit kodu repo açılınca push'lanacak; sürüm akışının ilk gerçek çalıştırması Kesit'te.
 
 ## Aşama 0: Organization temeli
 
@@ -24,10 +24,10 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 
 - [x] Çalışan boş uygulama: ayarlar ekranı, dil ve tema seçimi
 - [x] PR kontrolü: lint, test, eksik çeviri, derleme
-- [ ] Elle başlatılan sürüm akışı: dört platform paketi, SHA-256, taslak Release (yazıldı; main'e birleşip secret'lar girilince ilk çalıştırma yapılacak)
+- [ ] Elle başlatılan sürüm akışı: dört platform paketi, SHA-256, taslak Release (yazıldı ve main'de; ilk çalıştırma Kesit'te)
 - [x] Dependabot
 - [x] `.claude/skills/yeni-uygulama/SKILL.md`
-- [ ] CI yeşil (PR kontrolü yeşil), repo template olarak işaretli (proje sahibi)
+- [ ] CI yeşil ([#1](https://github.com/nosub-apps/app-template/pull/1) birleşti), repo template olarak işaretli (proje sahibi; oturumun ayar yetkisi yok)
 
 ## Aşama 3: PDF aracı v1.0.0
 
