@@ -1,4 +1,4 @@
-# merkez
+# roadmap
 
 [English](README.en.md)
 
@@ -13,7 +13,7 @@ NoSub Apps'in planlama reposu. Burada uygulama kodu yok; uygulamaların uyduğu 
 
 ## Yeni bir uygulama nasıl ortaya çıkar?
 
-1. Fikir [issue olarak](https://github.com/nosub-apps/merkez/issues/new/choose) açılır.
+1. Fikir [issue olarak](https://github.com/nosub-apps/roadmap/issues/new/choose) açılır.
 2. Standartlara uyup uymadığına ve iyi bir açık kaynak benzeri olup olmadığına bakılır.
 3. Uygunsa `FIKIRLER.md` listesine girer.
 4. Sırası gelince [app-template](https://github.com/nosub-apps/app-template) şablonundan kendi reposu açılır.

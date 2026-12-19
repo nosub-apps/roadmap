@@ -4,8 +4,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Göndermeden önce [FIKIRLER.md](https://github.com/nosub-apps/merkez/blob/main/FIKIRLER.md) dosyasına ve açık issue'lara bak, belki listededir.
-        Please check [FIKIRLER.md](https://github.com/nosub-apps/merkez/blob/main/FIKIRLER.md) and the open issues first; it may already be there.
+        Göndermeden önce [FIKIRLER.md](https://github.com/nosub-apps/roadmap/blob/main/FIKIRLER.md) dosyasına ve açık issue'lara bak, belki listededir.
+        Please check [FIKIRLER.md](https://github.com/nosub-apps/roadmap/blob/main/FIKIRLER.md) and the open issues first; it may already be there.
   - type: textarea
     id: job
     attributes:

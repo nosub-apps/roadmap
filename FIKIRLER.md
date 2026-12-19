@@ -1,6 +1,6 @@
 # Fikirler
 
-Yapılmayı bekleyen uygulamalar. Yeni fikirler [issue olarak](https://github.com/nosub-apps/merkez/issues/new/choose) gelir, uygun bulunanlar buraya eklenir.
+Yapılmayı bekleyen uygulamalar. Yeni fikirler [issue olarak](https://github.com/nosub-apps/roadmap/issues/new/choose) gelir, uygun bulunanlar buraya eklenir.
 
 | Uygulama | Durum |
 |---|---|

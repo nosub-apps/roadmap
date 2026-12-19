@@ -1,8 +1,8 @@
-# merkez
+# roadmap
 
 [Türkçe](README.md)
 
-*Merkez* is Turkish for "hub". This is where NoSub Apps is planned. There is no app code here, only the rules every app follows, the ideas waiting their turn and the roadmap.
+This is where NoSub Apps is planned. There is no app code here, only the rules every app follows, the ideas waiting their turn and what is being worked on now.
 
 | File | What's inside |
 |---|---|
@@ -13,7 +13,7 @@
 
 ## How an idea becomes an app
 
-1. Someone opens it [as an issue](https://github.com/nosub-apps/merkez/issues/new/choose).
+1. Someone opens it [as an issue](https://github.com/nosub-apps/roadmap/issues/new/choose).
 2. We check that it fits the standards and that a good open-source option doesn't already exist.
 3. If it fits, it goes on the `FIKIRLER.md` list.
 4. When its turn comes, it gets its own repository based on [app-template](https://github.com/nosub-apps/app-template).

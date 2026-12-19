@@ -17,7 +17,7 @@ NoSub Apps, reklamlı ya da abonelikli günlük uygulamaların ücretsiz, açık
 
 | Repo | Görevi |
 |---|---|
-| `merkez` | Standartlar, plan, fikirler, `yeni-uygulama` skill'i |
+| `roadmap` | Standartlar, plan, fikirler, `yeni-uygulama` skill'i |
 | `.github` | Ortak topluluk dosyaları ve şablonlar |
 | `app-template` | Yeni uygulamaların türetildiği şablon |
 
