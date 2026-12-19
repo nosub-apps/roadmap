@@ -2,7 +2,7 @@
 
 Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyayı okuyarak devam edebilmelidir.
 
-**Şu an:** Aşama 3: Kesit kodu main'de, 1.0.0 sürüm akışı çalışıyor. Sonra: elle test, yayın kontrol listesi, yayımlama (proje sahibi).
+**Şu an:** Aşama 4: Kesit 1.1.0 kodu tamam, taslak Release üretiliyor. Sonra: proje sahibi repoyu public yapar, 1.1.0 taslağını yayımlar, Android ve Windows'ta güncellemeyi bir sonraki sürümle elle dener.
 
 ## Aşama 0: Organization temeli
 
@@ -38,8 +38,8 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 
 - [ ] Kurulum paketleri: Windows kurulum programı (Inno Setup), macOS `.dmg`, Linux AppImage (CI'da üretiliyor, [kesit#12](https://github.com/nosub-apps/kesit/pull/12); elle kurulum denemesi bekliyor)
 - [ ] Uygulama içi güncelleme: Ayarlar'da "Yeni sürümleri denetle" (ilk açılışta sorulur, varsayılan kapalı); açıksa yalnızca `api.github.com`'a son sürüm sorulur, README Gizlilik'te yazar. Yeni sürümde bant ve Güncelle düğmesi: Android APK indirip kurulumu başlatır (INTERNET ve paket kurma izni), Windows kurulum programını indirip çalıştırır, macOS/Linux indirme sayfasını açar. İndirilen dosya SHA256SUMS ile doğrulanır. Yazıldı, [kesit#13](https://github.com/nosub-apps/kesit/pull/13); Android ve Windows kurulumu yayımlanmış iki sürümle elle denenecek.
-- [ ] Sürüm akışı notu CHANGELOG'dan iki dilde üretsin
-- [ ] APK'yı işlemci türüne göre böl (her biri ~20-25 MB)
+- [x] Sürüm akışı notu CHANGELOG'dan iki dilde üretsin ([kesit#14](https://github.com/nosub-apps/kesit/pull/14))
+- [x] APK'yı işlemci türüne göre böl; genel APK da kalıyor, güncelleme işlemciye uyanı seçiyor ([kesit#14](https://github.com/nosub-apps/kesit/pull/14))
 
 ## Kararlar
 
