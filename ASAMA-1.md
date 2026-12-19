@@ -1,6 +1,6 @@
 # Aşama 1: Araştırma ve plan
 
-Tarih: 2026-12-19. Kaynaklar en altta. Onay bekliyor.
+Tarih: 2026-12-19. Kaynaklar en altta. 2026-12-19'da onaylandı: Flutter, Kesit.
 
 ## 1. Çatı karşılaştırması
 
@@ -24,8 +24,8 @@ Tarih: 2026-12-19. Kaynaklar en altta. Onay bekliyor.
 
 - Doğrulama Mart 2026'da açıldı. 30 Eylül 2026'dan beri Brezilya, Endonezya, Singapur ve Tayland'da zorunlu; 2027'de tüm sertifikalı cihazlara yayılacak.
 - Doğrulanmamış geliştiricinin APK'sı için "gelişmiş akış" (ek onay adımları) Ağustos 2026'dan beri var; ADB ile kurulum muaf.
-- Ücretsiz "sınırlı dağıtım" hesabı yalnızca 20 cihaza izin veriyor; herkese dağıtım için tam hesap tek seferlik 25 USD ve kimlik doğrulaması istiyor.
-- **Karar gerekiyor (ücret doğurur):** 2027'den önce tam hesap açılsın mı? Açılmazsa README'de gelişmiş akış anlatılır. Ayrıntılar resmi sayfada (developer.android.com/developer-verification) kurulumdan önce yeniden kontrol edilmeli; ikincil kaynaklar bazı tarihlerde çelişiyor.
+- Ücretsiz "sınırlı dağıtım" hesabı en fazla **50** cihaza izin veriyor ve kimlik istemiyor (resmi sayfa, 2026-12-19: developer.android.com/developer-verification/guides/limited-distribution; ilk taslaktaki 20 yanlıştı); herkese dağıtım için tam hesap tek seferlik 25 USD ve kimlik doğrulaması istiyor.
+- **Karar:** şimdilik ödeme yok; tam hesap kararı ilk APK yayınından önce verilecek. Açılmazsa README'de gelişmiş akış anlatılır.
 
 ## 4. PDF aracı için isim
 
@@ -79,3 +79,9 @@ test/             lib ile aynı düzen
 - https://bayton.org/blog/2025/08/google-play-developer-verification/
 - https://medium.com/andamp/tauri-v2-one-codebase-4-all-909a07e9c827
 - https://blog.codercops.com/blog/tauri-2-desktop-mobile-apps-rust-web-2026
+
+## PDF kütüphanesi denemesi (Aşama 2 başı)
+
+`pdfrx_engine` 0.10.7 (MIT) + `pdfium_dart` 0.4.4 (MIT) + PDFium (BSD-3): üçü de GPLv3 ile uyumlu. PDFium derleme anında GitHub'dan indirilir; uygulama çalışırken ağ kullanmaz (`http` yalnızca kullanmayacağımız `openUri` içindir).
+
+Linux'ta denendi ve pypdf ile doğrulandı: iki dosya birleştirildi, sıralandı, bir sayfa 90° döndürüldü, bir sayfa silindi, bir sayfa ayrı dosyaya bölündü. Şifreli dosya `PdfPasswordException`, bozuk dosya `PdfException` verdi, çökme yok. Windows, macOS ve Android'de bu işlemler henüz denenmedi; pdfrx bu platformları destekliyor, Kesit'in CI'ında doğrulanacak.
