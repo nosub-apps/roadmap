@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Uygulama hatası / App bug
+    url: https://github.com/orgs/nosub-apps/repositories
+    about: Hatayı ilgili uygulamanın reposunda bildir / Report it in that app's own repository

@@ -1,0 +1,48 @@
+name: Uygulama fikri / App idea
+description: Reklamsız ve aboneliksiz hali olsa dediğin bir uygulama / An app you wish existed without ads or a subscription
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Göndermeden önce [FIKIRLER.md](https://github.com/nosub-apps/merkez/blob/main/FIKIRLER.md) dosyasına ve açık issue'lara bak, belki listededir.
+        Please check [FIKIRLER.md](https://github.com/nosub-apps/merkez/blob/main/FIKIRLER.md) and the open issues first; it may already be there.
+  - type: textarea
+    id: job
+    attributes:
+      label: Uygulama hangi işi yapsın? / What should the app do?
+      description: Tek cümleyle anlatmaya çalış. / Try to put it in one sentence.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: Bugün ne kullanıyorsun, nesi rahatsız ediyor? / What do you use today, and what bothers you about it?
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: En çok nerede lazım? / Where do you need it most?
+      multiple: true
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Android
+    validations:
+      required: true
+  - type: dropdown
+    id: offline
+    attributes:
+      label: İnternetsiz çalışabilir mi? / Could it work offline?
+      options:
+        - Evet / Yes
+        - Hayır, bağlantı şart / No, it needs a connection
+        - Bilmiyorum / Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: existing
+    attributes:
+      label: Bildiğin ücretsiz ve açık kaynak bir benzeri var mı? / Do you know a free, open-source alternative?
+      description: Varsa onda neyin eksik olduğunu yaz. / If so, tell us what it lacks.
