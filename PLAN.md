@@ -2,7 +2,7 @@
 
 Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyayı okuyarak devam edebilmelidir.
 
-**Şu an:** Aşama 3 başlıyor. Bekleyen: proje sahibi `nosub-apps/kesit` reposunu public açacak, dört Android secret'ını girecek ve app-template'i template olarak işaretleyecek. Kesit kodu repo açılınca push'lanacak; sürüm akışının ilk gerçek çalıştırması Kesit'te.
+**Şu an:** Aşama 3: Kesit kodu main'de, 1.0.0 sürüm akışı çalışıyor. Sonra: elle test, yayın kontrol listesi, yayımlama (proje sahibi).
 
 ## Aşama 0: Organization temeli
 
@@ -34,6 +34,10 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 - [ ] Kapsam: [FIKIRLER.md](FIKIRLER.md#pdf-aracı)
 - [ ] [Yayın kontrol listesi](STANDARTLAR.md#yayın-kontrol-listesi) tamam
 
+## Aşama 4: Kesit 1.1.0
+
+- [ ] Kurulum paketleri: Windows kurulum programı (Inno Setup), macOS `.dmg`, Linux AppImage
+
 ## Kararlar
 
 | Tarih | Karar | Neden |
@@ -44,4 +48,5 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 | 2026-12-19 | PDF kütüphanesi pdfrx (PDFium) | MIT/BSD, dört platform, Linux denemesi geçti |
 | 2026-12-19 | Ayar saklama shared_preferences | Flutter ekibinin BSD paketi, yalnızca cihazda |
 | 2026-12-19 | Android tam hesap ücreti şimdilik yok | Karar ilk APK yayınından önce |
+| 2026-12-19 | 1.0.0 zip ile çıkar, kurulum paketleri 1.1.0'da | Yeni araçlar denenmeden sürüme girmesin |
 | 2026-12-19 | Uzak masaüstünde elle kod paylaşımı | Projeye ait sunucu ve bakım yükü olmayacak |
