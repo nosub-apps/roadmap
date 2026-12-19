@@ -23,7 +23,7 @@ Repo oturuma bağlandıktan sonra:
 
 Uygulamanın işi ağ gerektiriyorsa Android `main/AndroidManifest.xml`'e `INTERNET` izni ekleme kararını proje sahibine sor ve README'nin Gizlilik bölümüne yaz.
 
-Proje sahibine hatırlat: Android imza anahtarını kendi bilgisayarında üretmeli ve dört secret'ı repoya girmeli (`README`, "Sürüm yayımlama"). Anahtar kaybolursa güncelleme yayımlanamaz; yedek şart. Anahtar üretme komutu:
+Proje sahibine hatırlat: Android imza anahtarını kendi bilgisayarında üretmeli ve dört secret'ı repoya girmeli (`docs/SURUM.md`). Anahtar kaybolursa güncelleme yayımlanamaz; yedek şart. Anahtar üretme komutu:
 
 ```bash
 keytool -genkeypair -v -keystore kesit-release.jks -keyalg RSA -keysize 4096 -validity 10000 -alias kesit
