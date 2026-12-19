@@ -2,7 +2,7 @@
 
 Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyayı okuyarak devam edebilmelidir.
 
-**Şu an:** Aşama 1, başlamadı.
+**Şu an:** Aşama 1 bitti, proje sahibinin onayı bekleniyor. Ayrıntı: [ASAMA-1.md](ASAMA-1.md)
 
 ## Aşama 0: Organization temeli
 
@@ -13,11 +13,11 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 
 ## Aşama 1: Araştırma ve plan (kod yazılmaz)
 
-- [ ] Dört platformu tek kod tabanından üreten seçenekler karşılaştırıldı (en az Flutter ve Tauri 2). Ölçütler sırasıyla: dört platform desteği, kurulum dosyası boyutu, performans, bakım kolaylığı
-- [ ] GitHub Actions'ın public repolardaki runner ve ücret koşulları doğrulandı
-- [ ] Android geliştirici doğrulama kuralları doğrulandı
-- [ ] PDF aracı için 3 isim önerildi, aynı adlı bilinen proje olup olmadığına bakıldı
-- [ ] Klasör ağacı, özellik listesi ve riskler yazıldı
+- [x] Dört platformu tek kod tabanından üreten seçenekler karşılaştırıldı (en az Flutter ve Tauri 2). Ölçütler sırasıyla: dört platform desteği, kurulum dosyası boyutu, performans, bakım kolaylığı
+- [x] GitHub Actions'ın public repolardaki runner ve ücret koşulları doğrulandı
+- [x] Android geliştirici doğrulama kuralları doğrulandı
+- [x] PDF aracı için 3 isim önerildi, aynı adlı bilinen proje olup olmadığına bakıldı
+- [x] Klasör ağacı, özellik listesi ve riskler yazıldı
 - [ ] Proje sahibi planı onayladı
 
 ## Aşama 2: app-template
