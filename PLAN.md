@@ -2,7 +2,7 @@
 
 Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyayı okuyarak devam edebilmelidir.
 
-**Şu an:** Aşama 4: Kesit 1.1.0 kodu tamam, taslak Release üretiliyor. Sonra: proje sahibi repoyu public yapar, 1.1.0 taslağını yayımlar, Android ve Windows'ta güncellemeyi bir sonraki sürümle elle dener.
+**Şu an:** Aşama 5: Kesit 1.2.0. 1.1.0 yayımlandı, repo public. Dosya çubuğu ve önizleme yakınlaştırması yazıldı ([kesit#16](https://github.com/nosub-apps/kesit/pull/16)). Sonra: 1.2.0 taslağı; proje sahibi yayımlar ve Android/Windows'ta 1.1.0'dan güncellemeyi elle dener.
 
 ## Aşama 0: Organization temeli
 
@@ -41,6 +41,12 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 - [x] Sürüm akışı notu CHANGELOG'dan iki dilde üretsin ([kesit#14](https://github.com/nosub-apps/kesit/pull/14))
 - [x] APK'yı işlemci türüne göre böl; genel APK da kalıyor, güncelleme işlemciye uyanı seçiyor ([kesit#14](https://github.com/nosub-apps/kesit/pull/14))
 
+## Aşama 5: Kesit 1.2.0
+
+- [ ] Eklenen dosyaların çubuğu; ada tıklayınca sayfalar tek karta toplanır. Kart, dosyanın ilk ve son sayfası arasını kapsar; araya konan başka dosya sayfaları kartla taşınır, iç içe dosyalarda önce başlayan dıştadır ([kesit#16](https://github.com/nosub-apps/kesit/pull/16))
+- [ ] Önizlemede tekerlekle imleç noktasına yakınlaştırma, sürükleyerek/ok tuşlarıyla gezinme, Page Up/Down, çift tıklama ([kesit#16](https://github.com/nosub-apps/kesit/pull/16))
+- [ ] 1.2.0 taslak Release; 1.1.0'dan uygulama içi güncelleme Android ve Windows'ta elle denenir
+
 ## Kararlar
 
 | Tarih | Karar | Neden |
@@ -55,3 +61,4 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 | 2026-12-19 | Uygulama içi güncelleme 1.1.0'da, isteğe bağlı | Standart 2: ağ bağlantısı yalnızca kullanıcı açarsa ve README'de yazılı |
 | 2026-12-19 | Güncelleme için crypto, url_launcher, path_provider doğrudan bağımlılık | Zaten dolaylı olarak uygulamadaydı; BSD-3 |
 | 2026-12-19 | Uzak masaüstünde elle kod paylaşımı | Projeye ait sunucu ve bakım yükü olmayacak |
+| 2026-12-20 | Toplanan kart dosyanın ilk ve son sayfası arasını kapsar | Araya konan sayfa kartla taşınır; çıktı her zaman görünen sırayı izler |
