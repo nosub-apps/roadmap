@@ -55,7 +55,9 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 - [x] Site: arama, süzme, sıralama, koşullar (depozito, muafiyet, yaş, ehliyet yılı, km), TR/EN, Açık/Koyu/Sistem
 - [x] `wrangler dev` ve Playwright ile uçtan uca denendi
 - [ ] Cloudflare hesabı, `CLOUDFLARE_API_TOKEN` ve `CLOUDFLARE_ACCOUNT_ID` secret'ları, Pages kaynağı GitHub Actions (proje sahibi)
-- [ ] Garenta, Avis, Budget: siteleri veri merkezi IP'sine doğrulama sayfası gösteriyor; proje sahibinin tarayıcısından alınacak HAR kaydıyla akış incelenecek
+- [x] Şube seçimi: şehir, havalimanı, şehirdeki bütün şubeler ya da tek tek şubeler (362 şube); sürücü yaşı, ehliyet süresi; fiyat, depozito, km ve şube filtreleri; araç fotoğrafı ve aşan km ücreti
+- [x] Garenta: fiyatı okunamıyor (API betik isteklerini engelliyor), aynı aramayı Garenta'da açan bağlantı var
+- [ ] Avis ve Budget: ev bağlantısından da doğrulama sayfası veriyor; bot korumasını aşmak yapılmayacak, sitelerine bağlantı veriliyor
 - [ ] Ek sigorta ve ek sürücü ücretleri (firmaların ikinci rezervasyon adımında)
 
 ## Kararlar
@@ -76,3 +78,5 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 | 2026-12-20 | Kıyas web sitesi: Vite + TypeScript, GitHub Pages; fiyatlar Cloudflare Worker'da | Uygulama paketi gerekmez; Worker ücretsiz katmanda ve yalnızca arama gelince çalışır |
 | 2026-12-20 | Kıyas'ta herkese açık en düşük fiyat gösterilir | Kart, üyelik ve kampanya kodu indirimleri giriş gerektirir ve kişiye özeldir |
 | 2026-12-20 | Kıyas `main`'e doğrudan push'lanır | Proje sahibinin isteği |
+| 2026-12-20 | Garenta, Avis, Budget'ın bot koruması aşılmaz | Firmanın erişim kuralı; Garenta'ya arama bağlantısı, diğerlerine site bağlantısı verilir |
+| 2026-12-20 | Kıyas'ta tek aramada en fazla 25 şube | Fiyat sunucusunun ücretsiz katmanı ve bekleme süresi |
