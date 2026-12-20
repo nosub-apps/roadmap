@@ -2,7 +2,7 @@
 
 Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyayı okuyarak devam edebilmelidir.
 
-**Şu an:** Kesit 1.2.0 yayında. Bekleyen: proje sahibi Android ve Windows'ta 1.1.0'dan uygulama içi güncellemeyi elle dener. Sonra sıradaki uygulama FIKIRLER.md'den seçilir.
+**Şu an:** Kıyas 0.1.0 `main`'de. Bekleyen: proje sahibi Cloudflare secret'larını girer ve GitHub Pages'i açar (Aşama 6). Kesit'te 1.1.0'dan uygulama içi güncellemenin elle denemesi hâlâ bekliyor.
 
 ## Aşama 0: Organization temeli
 
@@ -48,6 +48,16 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 - [x] 1.2.0 yayımlandı (2026-12-20), README ekran görüntüleri yenilendi ([kesit#18](https://github.com/nosub-apps/kesit/pull/18))
 - [ ] 1.1.0'dan uygulama içi güncelleme Android ve Windows'ta elle denenir (proje sahibi)
 
+## Aşama 6: Kıyas 0.1.0 (araç kiralama karşılaştırma sitesi)
+
+- [x] Repo [nosub-apps/kiyas](https://github.com/nosub-apps/kiyas): CLAUDE.md, GPLv3, Dependabot, CI, dağıtım iş akışı
+- [x] Sixt, Europcar, Enterprise ve Hertz arama akışları gerçek isteklerle çözüldü, ayrıştırıcılar kayıtlı yanıtlarla test edildi
+- [x] Site: arama, süzme, sıralama, koşullar (depozito, muafiyet, yaş, ehliyet yılı, km), TR/EN, Açık/Koyu/Sistem
+- [x] `wrangler dev` ve Playwright ile uçtan uca denendi
+- [ ] Cloudflare hesabı, `CLOUDFLARE_API_TOKEN` ve `CLOUDFLARE_ACCOUNT_ID` secret'ları, Pages kaynağı GitHub Actions (proje sahibi)
+- [ ] Garenta, Avis, Budget: siteleri veri merkezi IP'sine doğrulama sayfası gösteriyor; proje sahibinin tarayıcısından alınacak HAR kaydıyla akış incelenecek
+- [ ] Ek sigorta ve ek sürücü ücretleri (firmaların ikinci rezervasyon adımında)
+
 ## Kararlar
 
 | Tarih | Karar | Neden |
@@ -63,3 +73,6 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 | 2026-12-19 | Güncelleme için crypto, url_launcher, path_provider doğrudan bağımlılık | Zaten dolaylı olarak uygulamadaydı; BSD-3 |
 | 2026-12-19 | Uzak masaüstünde elle kod paylaşımı | Projeye ait sunucu ve bakım yükü olmayacak |
 | 2026-12-20 | Toplanan kart dosyanın ilk ve son sayfası arasını kapsar | Araya konan sayfa kartla taşınır; çıktı her zaman görünen sırayı izler |
+| 2026-12-20 | Kıyas web sitesi: Vite + TypeScript, GitHub Pages; fiyatlar Cloudflare Worker'da | Uygulama paketi gerekmez; Worker ücretsiz katmanda ve yalnızca arama gelince çalışır |
+| 2026-12-20 | Kıyas'ta herkese açık en düşük fiyat gösterilir | Kart, üyelik ve kampanya kodu indirimleri giriş gerektirir ve kişiye özeldir |
+| 2026-12-20 | Kıyas `main`'e doğrudan push'lanır | Proje sahibinin isteği |
