@@ -2,7 +2,7 @@
 
 Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyayı okuyarak devam edebilmelidir.
 
-**Şu an:** Aşama 5: Kesit 1.2.0. 1.1.0 yayımlandı, repo public. Dosya çubuğu ve önizleme yakınlaştırması yazıldı ([kesit#16](https://github.com/nosub-apps/kesit/pull/16)). Sonra: 1.2.0 taslağı; proje sahibi yayımlar ve Android/Windows'ta 1.1.0'dan güncellemeyi elle dener.
+**Şu an:** Kesit 1.2.0 yayında. Bekleyen: proje sahibi Android ve Windows'ta 1.1.0'dan uygulama içi güncellemeyi elle dener. Sonra sıradaki uygulama FIKIRLER.md'den seçilir.
 
 ## Aşama 0: Organization temeli
 
@@ -43,9 +43,10 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 
 ## Aşama 5: Kesit 1.2.0
 
-- [ ] Eklenen dosyaların çubuğu; ada tıklayınca sayfalar tek karta toplanır. Kart, dosyanın ilk ve son sayfası arasını kapsar; araya konan başka dosya sayfaları kartla taşınır, iç içe dosyalarda önce başlayan dıştadır ([kesit#16](https://github.com/nosub-apps/kesit/pull/16))
-- [ ] Önizlemede tekerlekle imleç noktasına yakınlaştırma, sürükleyerek/ok tuşlarıyla gezinme, Page Up/Down, çift tıklama ([kesit#16](https://github.com/nosub-apps/kesit/pull/16))
-- [ ] 1.2.0 taslak Release; 1.1.0'dan uygulama içi güncelleme Android ve Windows'ta elle denenir
+- [x] Eklenen dosyaların çubuğu; ada tıklayınca sayfalar tek karta toplanır. Kart, dosyanın ilk ve son sayfası arasını kapsar; araya konan başka dosya sayfaları kartla taşınır, iç içe dosyalarda önce başlayan dıştadır ([kesit#16](https://github.com/nosub-apps/kesit/pull/16))
+- [x] Önizlemede tekerlekle imleç noktasına yakınlaştırma, sürükleyerek/ok tuşlarıyla gezinme, Page Up/Down, çift tıklama ([kesit#16](https://github.com/nosub-apps/kesit/pull/16))
+- [x] 1.2.0 yayımlandı (2026-12-20), README ekran görüntüleri yenilendi ([kesit#18](https://github.com/nosub-apps/kesit/pull/18))
+- [ ] 1.1.0'dan uygulama içi güncelleme Android ve Windows'ta elle denenir (proje sahibi)
 
 ## Kararlar
 
