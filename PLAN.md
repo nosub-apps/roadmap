@@ -2,7 +2,7 @@
 
 Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyayı okuyarak devam edebilmelidir.
 
-**Şu an:** Kıyas 0.1.0 `main`'de. Bekleyen: proje sahibi Cloudflare secret'larını girer ve GitHub Pages'i açar (Aşama 6). Kesit'te 1.1.0'dan uygulama içi güncellemenin elle denemesi hâlâ bekliyor.
+**Şu an:** Kıyas yayında (Worker ve Pages), 13 firmanın 9'undan fiyat geliyor. Sıradaki: Avis/Budget arama bağlantısı için sitelerinin betiği proje sahibinin tarayıcısından alınacak; ek sigorta ve ek sürücü ücretleri. Kesit'te 1.1.0'dan uygulama içi güncellemenin elle denemesi hâlâ bekliyor.
 
 ## Aşama 0: Organization temeli
 
@@ -54,9 +54,11 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 - [x] Sixt, Europcar, Enterprise ve Hertz arama akışları gerçek isteklerle çözüldü, ayrıştırıcılar kayıtlı yanıtlarla test edildi
 - [x] Site: arama, süzme, sıralama, koşullar (depozito, muafiyet, yaş, ehliyet yılı, km), TR/EN, Açık/Koyu/Sistem
 - [x] `wrangler dev` ve Playwright ile uçtan uca denendi
-- [ ] Cloudflare hesabı, `CLOUDFLARE_API_TOKEN` ve `CLOUDFLARE_ACCOUNT_ID` secret'ları, Pages kaynağı GitHub Actions (proje sahibi)
+- [x] Cloudflare hesabı, `CLOUDFLARE_API_TOKEN` ve `CLOUDFLARE_ACCOUNT_ID` secret'ları, Pages kaynağı GitHub Actions (proje sahibi)
 - [x] Şube seçimi: şehir, havalimanı, şehirdeki bütün şubeler ya da tek tek şubeler (362 şube); sürücü yaşı, ehliyet süresi; fiyat, depozito, km ve şube filtreleri; araç fotoğrafı ve aşan km ücreti
 - [x] Garenta: fiyatı okunamıyor (API betik isteklerini engelliyor), aynı aramayı Garenta'da açan bağlantı var
+- [x] Yeni firmalar canlıda denendi: Ziraat Filo, WindyCar, Praticar, Green Motion, Auto Home, Zenta Mobility, Pandora (513 şube). Rentgo doğrulama sayfası veriyor, bağlantı. Everyday'in resmî sitesi bulunamadı
+- [x] Vites seçimi arama formunda, filtre paneli kendi içinde kayar, takvim ve tarih biçimi dile uyar
 - [ ] Avis ve Budget: ev bağlantısından da doğrulama sayfası veriyor; bot korumasını aşmak yapılmayacak, sitelerine bağlantı veriliyor
 - [ ] Ek sigorta ve ek sürücü ücretleri (firmaların ikinci rezervasyon adımında)
 
@@ -79,4 +81,5 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 | 2026-12-20 | Kıyas'ta herkese açık en düşük fiyat gösterilir | Kart, üyelik ve kampanya kodu indirimleri giriş gerektirir ve kişiye özeldir |
 | 2026-12-20 | Kıyas `main`'e doğrudan push'lanır | Proje sahibinin isteği |
 | 2026-12-20 | Garenta, Avis, Budget'ın bot koruması aşılmaz | Firmanın erişim kuralı; Garenta'ya arama bağlantısı, diğerlerine site bağlantısı verilir |
+| 2026-12-20 | Pandora'nın avro fiyatı TCMB döviz satış kuruyla TL'ye çevrilir, avro fiyatı kartta yazar | Site yalnızca avro veriyor; sıralama tek para biriminde olmalı |
 | 2026-12-20 | Kıyas'ta tek aramada en fazla 25 şube | Fiyat sunucusunun ücretsiz katmanı ve bekleme süresi |
