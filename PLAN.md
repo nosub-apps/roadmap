@@ -2,7 +2,7 @@
 
 Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyayı okuyarak devam edebilmelidir.
 
-**Şu an:** Kıyas yayında (Worker ve Pages), 13 firmanın 9'undan fiyat geliyor. Sıradaki: ek sigorta ve ek sürücü ücretleri. Kesit'te 1.1.0'dan uygulama içi güncellemenin elle denemesi hâlâ bekliyor.
+**Şu an:** Kıyas yayında (Worker ve Pages). 11 firmadan fiyat okunuyor, 4'ünde ek sürücü ve güvence ücretleri de var. Son kullanıcı denetimi bitti. Sıradaki: proje sahibi TR ve EN metinleri okusun. Kesit'te 1.1.0'dan uygulama içi güncellemenin elle denemesi hâlâ bekliyor.
 
 ## Aşama 0: Organization temeli
 
@@ -61,7 +61,9 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 - [x] Vites seçimi arama formunda, filtre paneli kendi içinde kayar, takvim ve tarih biçimi dile uyar
 - [x] Avis ve Budget: fiyat okunamıyor (doğrulama sayfası), arama bağlantısı da kurulamıyor: arama Avis sayfasındaki betikten oturuma bağlı doğrulama alanıyla gönderiliyor, sonuç adresini sunucu üretiyor. Sitelerine bağlantı veriliyor
 - [x] Gar, AVM ve semtler: birden çok firmanın şubesi olan her nokta tek seçenek (44 nokta)
-- [ ] Ek sigorta ve ek sürücü ücretleri (firmaların ikinci rezervasyon adımında)
+- [x] Ek sürücü, genç sürücü ve ek güvence ücretleri: Ziraat Filo, Green Motion, Auto Home, Zenta Mobility. Araç seçilince açılan sayfadan okunur, rezervasyon oluşmaz. Sixt'te her araç için ayrı sayfa gerekiyor (araç başına ~3 sn), Europcar sepete ekleyince, Praticar kiralama kaydı açınca gösteriyor; bunlar okunmuyor
+- [x] Son kullanıcı denetimi: 375 px mobil, 2 dil × 2 tema, axe taraması temiz, sunucuya ulaşılamama ve boş arama durumları, site simgesi; 11 firma 2026-12-23'te canlı denendi (Sixt Ocak iadelerine fiyat vermiyor)
+- [ ] Türkçe ve İngilizce metinler bir insan tarafından okunur (proje sahibi)
 
 ## Kararlar
 
@@ -83,4 +85,5 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 | 2026-12-20 | Kıyas `main`'e doğrudan push'lanır | Proje sahibinin isteği |
 | 2026-12-20 | Garenta, Avis, Budget'ın bot koruması aşılmaz | Firmanın erişim kuralı; Garenta'ya arama bağlantısı, diğerlerine site bağlantısı verilir |
 | 2026-12-20 | Pandora'nın avro fiyatı TCMB döviz satış kuruyla TL'ye çevrilir, avro fiyatı kartta yazar | Site yalnızca avro veriyor; sıralama tek para biriminde olmalı |
+| 2026-12-23 | Kıyas'ta ek ücretler yalnızca firmada kayıt açmayan adımlardan okunur | Europcar sepeti ve Praticar kiralama isteği firmada kayıt oluşturur |
 | 2026-12-20 | Kıyas'ta tek aramada en fazla 25 şube | Fiyat sunucusunun ücretsiz katmanı ve bekleme süresi |
