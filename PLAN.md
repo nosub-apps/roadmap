@@ -85,5 +85,5 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 | 2026-12-20 | Kıyas `main`'e doğrudan push'lanır | Proje sahibinin isteği |
 | 2026-12-20 | Garenta, Avis, Budget'ın bot koruması aşılmaz | Firmanın erişim kuralı; Garenta'ya arama bağlantısı, diğerlerine site bağlantısı verilir |
 | 2026-12-20 | Pandora'nın avro fiyatı TCMB döviz satış kuruyla TL'ye çevrilir, avro fiyatı kartta yazar | Site yalnızca avro veriyor; sıralama tek para biriminde olmalı |
-| 2026-12-23 | Kıyas'ta ek ücretler yalnızca firmada kayıt açmayan adımlardan okunur | Europcar sepeti ve Praticar kiralama isteği firmada kayıt oluşturur |
 | 2026-12-20 | Kıyas'ta tek aramada en fazla 25 şube | Fiyat sunucusunun ücretsiz katmanı ve bekleme süresi |
+| 2026-12-23 | Kıyas'ta ek ücretler yalnızca firmada kayıt açmayan adımlardan okunur | Europcar sepeti ve Praticar kiralama isteği firmada kayıt oluşturur |
