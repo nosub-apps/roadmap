@@ -2,7 +2,7 @@
 
 Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyayı okuyarak devam edebilmelidir.
 
-**Şu an:** Kıyas yayında (Worker ve Pages), 13 firmanın 9'undan fiyat geliyor. Sıradaki: Avis/Budget arama bağlantısı için sitelerinin betiği proje sahibinin tarayıcısından alınacak; ek sigorta ve ek sürücü ücretleri. Kesit'te 1.1.0'dan uygulama içi güncellemenin elle denemesi hâlâ bekliyor.
+**Şu an:** Kıyas yayında (Worker ve Pages), 13 firmanın 9'undan fiyat geliyor. Sıradaki: ek sigorta ve ek sürücü ücretleri. Kesit'te 1.1.0'dan uygulama içi güncellemenin elle denemesi hâlâ bekliyor.
 
 ## Aşama 0: Organization temeli
 
@@ -59,7 +59,8 @@ Her aşama sonunda güncellenir. Yeni bir çalışma oturumu yalnızca bu dosyay
 - [x] Garenta: fiyatı okunamıyor (API betik isteklerini engelliyor), aynı aramayı Garenta'da açan bağlantı var
 - [x] Yeni firmalar canlıda denendi: Ziraat Filo, WindyCar, Praticar, Green Motion, Auto Home, Zenta Mobility, Pandora (513 şube). Rentgo doğrulama sayfası veriyor, bağlantı. Everyday'in resmî sitesi bulunamadı
 - [x] Vites seçimi arama formunda, filtre paneli kendi içinde kayar, takvim ve tarih biçimi dile uyar
-- [ ] Avis ve Budget: ev bağlantısından da doğrulama sayfası veriyor; bot korumasını aşmak yapılmayacak, sitelerine bağlantı veriliyor
+- [x] Avis ve Budget: fiyat okunamıyor (doğrulama sayfası), arama bağlantısı da kurulamıyor: arama Avis sayfasındaki betikten oturuma bağlı doğrulama alanıyla gönderiliyor, sonuç adresini sunucu üretiyor. Sitelerine bağlantı veriliyor
+- [x] Gar, AVM ve semtler: birden çok firmanın şubesi olan her nokta tek seçenek (44 nokta)
 - [ ] Ek sigorta ve ek sürücü ücretleri (firmaların ikinci rezervasyon adımında)
 
 ## Kararlar
